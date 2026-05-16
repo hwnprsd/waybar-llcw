@@ -1,0 +1,23 @@
+// Add "custom/llcw" wherever you want it in modules-right (or modules-left/center).
+// Then paste the module definition block below into the same config file.
+
+// In modules-right, e.g. between temperature and memory:
+//
+//     "modules-right": [
+//         ...,
+//         "temperature",
+//         "custom/llcw",
+//         "memory",
+//         ...
+//     ],
+
+"custom/llcw": {
+    "exec": "~/.config/waybar/scripts/llcw-status.sh",
+    "return-type": "json",
+    "interval": 3,
+    "signal": 8,
+    "on-click": "~/.config/waybar/scripts/llcw-control.sh",
+    "on-click-right": "ll-connect-wireless restart && pkill -RTMIN+8 waybar",
+    "on-click-middle": "footclient -T llcw_monitor -e ll-connect-wireless monitor",
+    "tooltip": true
+}

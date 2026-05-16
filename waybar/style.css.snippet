@@ -1,0 +1,22 @@
+/* Add #custom-llcw to the module padding + hover blocks already in your
+ * waybar style.css, then paste the class colour rules below. Adjust the
+ * preset class colours to taste. */
+
+/* Inside your generic module padding block: */
+/*
+    #custom-llcw,
+*/
+
+/* Inside your generic hover block: */
+/*
+    #custom-llcw:hover,
+*/
+
+/* Class colours emitted by llcw-status.sh */
+#custom-llcw.warning  { color: #ff9f0a; }
+#custom-llcw.stopped  { color: #6e6e73; }
+#custom-llcw.max,
+#custom-llcw.performance { color: #ff453a; }
+#custom-llcw.balanced { color: #0a84ff; }
+#custom-llcw.silent,
+#custom-llcw.quiet    { color: #6e6e73; }
